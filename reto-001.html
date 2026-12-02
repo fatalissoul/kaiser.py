@@ -9,18 +9,20 @@
   <link rel="icon" href="assets/marca/favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="apple-touch-icon" href="assets/marca/apple-touch-icon.png" sizes="180x180">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="marca.css">
 </head>
 <body class="challenge-page">
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
   <header class="topbar">
     <a class="brand" href="index.html" aria-label="KaiserD · Inicio"><img src="assets/marca/kaiserd.svg" width="352" height="128" alt=""></a>
-    <nav id="navegacion" aria-label="Principal"><a href="index.html#desafios">Archivo de desafíos</a><a class="nav-cta" href="#mision">La misión <span>↓</span></a></nav>
-    <button class="menu-toggle" id="menuToggle" type="button" aria-controls="navegacion" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <nav><a href="index.html#desafios">Archivo de desafíos</a><a class="nav-cta" href="#mision">La misión <span>↓</span></a></nav>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
   </header>
   <main class="section-wrap reto-main">
     <a href="index.html#desafios" class="back-link">← VOLVER AL ARCHIVO</a>
     <div class="reto-heading">
-      <p class="eyebrow">Archivo 001</p>
-      <div class="reto-title-row"><div><h1>La señal <span class="highlight">encontrada.</span></h1></div><span class="level-chip">DIFICULTAD 08/10</span></div>
+      <div class="eyebrow"><span class="pulse"></span> KAISERD / ARCHIVO 001</div>
+      <div class="reto-title-row"><div><div class="section-kicker">TECH CHALLENGE / 001</div><h1>La señal <span class="gradient-text">encontrada.</span></h1></div><span class="level-chip">DIFICULTAD 08/10</span></div>
       <p class="reto-intro">Tienes una cadena Base64 y una misión: descubrir qué hacer con ella, seguir las pistas que encuentres y llegar a la palabra final. No asumas que la primera respuesta es la definitiva.</p>
     </div>
 
@@ -31,16 +33,16 @@
         <a class="button button-primary download-button" href="assets/reto-001/senal_base64.txt" download="KaiserPy_Reto001_Base64.txt"><span>↓</span> Descargar cadena Base64</a>
         <div class="file-meta"><span>ARCHIVO: TXT</span><span>CONTENIDO: BASE64</span><span>ORIGEN: KAISERD</span></div>
         <div class="mission-divider"></div>
-        <div class="panel-heading"><span class="panel-icon">02</span><div><small>PISTAS INICIALES</small><h2>Observa con atención.</h2></div></div>
+        <div class="panel-heading"><span class="panel-icon purple">02</span><div><small>PISTAS INICIALES</small><h2>Observa con atención.</h2></div></div>
         <ul class="clue-list">
           <li><span>01</span> La cadena representa un archivo, no un mensaje de texto.</li>
           <li><span>02</span> No te quedes únicamente con la primera información que logres obtener.</li>
           <li><span>03</span> Cada detalle puede ser importante. Busca relaciones entre los fragmentos.</li>
         </ul>
         <div class="hint-area">
-          <button class="hint-toggle" id="hintOne" type="button" aria-controls="hintContentOne" aria-expanded="false"><span>＋</span> Pista opcional 01</button>
+          <button class="hint-toggle" id="hintOne" aria-expanded="false"><span>＋</span> Pista opcional 01</button>
           <div class="hint-content" id="hintContentOne" hidden>Si encuentras varios fragmentos, no los interpretes de forma aislada. Busca qué tienen en común.</div>
-          <button class="hint-toggle" id="hintTwo" type="button" aria-controls="hintContentTwo" aria-expanded="false"><span>＋</span> Pista opcional 02</button>
+          <button class="hint-toggle" id="hintTwo" aria-expanded="false"><span>＋</span> Pista opcional 02</button>
           <div class="hint-content" id="hintContentTwo" hidden>A veces, la clave no está en descifrar cada fragmento por separado, sino en descubrir cómo encajan.</div>
         </div>
       </div>
@@ -57,7 +59,7 @@
     </section>
 
     <section class="answer-panel panel">
-      <div class="answer-heading"><div><div class="section-kicker">VALIDACIÓN / 001</div><h2>¿Encontraste la palabra?</h2><p>Introduce tu respuesta final. No incluyas explicaciones ni espacios adicionales.</p></div><img class="answer-symbol" src="assets/marca/sello.svg" width="128" height="128" alt=""></div>
+      <div class="answer-heading"><div><div class="section-kicker">VALIDACIÓN / 001</div><h2>¿Encontraste la palabra?</h2><p>Introduce tu respuesta final. No incluyas explicaciones ni espacios adicionales.</p></div><div class="answer-symbol">⌁</div></div>
       <form id="answerForm" autocomplete="off">
         <label for="answerInput">RESPUESTA</label>
         <div class="answer-input-row"><span class="input-prefix">&gt;_</span><input id="answerInput" name="answer" type="text" placeholder="Escribe aquí tu respuesta..." maxlength="40" spellcheck="false" required><button class="button button-primary" type="submit">Verificar <span>→</span></button></div>
@@ -68,7 +70,7 @@
       </div>
       <div class="answer-foot"><span>KAISERD // ARCHIVO 001</span><span>LA RESPUESTA DISTINGUE MAYÚSCULAS Y MINÚSCULAS: NO</span></div>
     </section>
-    <footer class="reto-footer-line"><a class="brand footer-brand" href="index.html" aria-label="KaiserD · Inicio"><img src="assets/marca/kaiserd.svg" width="352" height="128" alt=""></a><a href="index.html#desafios">Volver al archivo <span aria-hidden="true">↗</span></a></footer>
+    <div class="reto-footer-line"><span>KAISERD</span><span>DECODIFICA. INVESTIGA. DESCUBRE.</span><a href="index.html">INICIO ↑</a></div>
   </main>
   <script src="script.js"></script><script src="reto.js"></script>
 </body>

@@ -1,29 +1,26 @@
-# Kaiser.py — GitHub Pages
+# KaiserD · GitHub Pages
 
-Sitio estático en español para publicar los desafíos de Kaiser.py.
+Sitio estático en español para publicar los desafíos de KaiserD en el repositorio `kaiser.py`.
 
-## Contenido
-- `index.html`: portada y catálogo de desafíos.
-- `reto-001.html`: página del desafío Base64.
-- `styles.css`: diseño responsive.
-- `script.js`: navegación móvil y pistas.
-- `reto.js`: validación local de la respuesta.
-- `assets/reto-001/senal_base64.txt`: cadena Base64 real del reto.
+## Estructura
 
-## Publicar en GitHub Pages
-1. Crea un repositorio público llamado `kaiser-py` (o el nombre que prefieras).
-2. Sube todos los archivos y carpetas de este paquete manteniendo la estructura.
-3. En GitHub abre **Settings → Pages**.
-4. En **Build and deployment**, elige **Deploy from a branch**.
-5. Selecciona la rama `main` y la carpeta `/ (root)`, y guarda.
-6. Espera a que GitHub publique el sitio. La URL suele ser:
-   `https://TU-USUARIO.github.io/kaiser-py/`
+| Archivo o carpeta | Función |
+| --- | --- |
+| `index.html` | Portada y catálogo. |
+| `reto-001.html` | Instrucciones, descarga, pistas y formulario del reto 001. |
+| `styles.css` | Diseño adaptable y componentes del sitio. |
+| `marca.css` | Apariencia de KaiserD. Se carga después de los estilos base en las dos páginas. |
+| `assets/marca/` | Logotipo, sello, favicons y variables de la paleta. |
+| `script.js` | Menú móvil y pistas. |
+| `reto.js` | Envía la respuesta al validador de Cloudflare Workers y muestra el resultado. |
+| `assets/reto-001/senal_base64.txt` | Archivo descargable del reto. |
 
-Si el repositorio se llama `TU-USUARIO.github.io`, la URL será:
-`https://TU-USUARIO.github.io/`
+## Identidad visual
 
-## Importante sobre la respuesta
-La validación de `ORIGEN` ocurre en `reto.js`, en el navegador. Esto permite que el reto funcione sin backend ni costos, pero una persona con conocimientos de desarrollo puede inspeccionar el código y encontrar la respuesta. Es apropiado para una primera experiencia comunitaria, no para un concurso con premio o validación confidencial. Para eso, conecta un backend o una función serverless y mueve allí la verificación.
+Para cambiar la paleta o los recursos gráficos, utiliza `assets/marca/` y `marca.css`. Los logotipos y favicons se referencian con rutas relativas en el HTML porque GitHub Pages publica este sitio debajo de `/kaiser.py/`. Conserva los identificadores del menú, las pistas y el formulario que utilizan los scripts.
 
-## Comprobación local
-Abre `index.html` en el navegador para revisar el diseño. Para probar el flujo completo, entra a **Abrir archivo 001**, descarga el TXT, resuelve el reto y escribe `ORIGEN`.
+## Publicación y comprobación
+
+GitHub Pages publica `main` desde `/ (root)` en https://fatalissoul.github.io/kaiser.py/. El despliegue de GitHub Pages y el build del Worker `kaiserpy-validator` son comprobaciones distintas.
+
+Para revisar el sitio localmente, sirve la carpeta por HTTP y abre `index.html`. Entra al reto 001, abre y cierra las pistas, comprueba la descarga y verifica el estado del formulario. La validación real depende del servicio de Cloudflare configurado en `reto.js`.

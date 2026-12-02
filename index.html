@@ -10,42 +10,53 @@
   <link rel="icon" href="assets/marca/favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="apple-touch-icon" href="assets/marca/apple-touch-icon.png" sizes="180x180">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="marca.css">
 </head>
 <body>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
   <header class="topbar">
     <a class="brand" href="#inicio" aria-label="KaiserD · Inicio"><img src="assets/marca/kaiserd.svg" width="352" height="128" alt=""></a>
-    <nav id="navegacion" aria-label="Principal">
+    <nav>
       <a href="#filosofia">Acerca de</a>
       <a href="#desafios">Desafíos</a>
-      <a class="nav-cta" href="reto-001.html">Entrar al reto <span>↗</span></a>
+      <a class="nav-cta" href="#reto-001">Entrar al reto <span>↗</span></a>
     </nav>
-    <button class="menu-toggle" id="menuToggle" type="button" aria-controls="navegacion" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
   </header>
 
   <main id="inicio">
     <section class="hero section-wrap">
       <div class="hero-copy">
-        <p class="eyebrow">Laboratorio digital</p>
-        <h1>No todo lo que ves es <span class="highlight">todo lo que existe.</span></h1>
-        <p class="hero-lead">Desafíos de codificación, lógica y análisis digital. Sigue las pistas y descubre qué se esconde detrás de cada archivo.</p>
+        <div class="eyebrow"><span class="pulse"></span> LABORATORIO DIGITAL <span class="eyebrow-line"></span> KAISERD</div>
+        <h1>No todo lo que ves<br>es <span class="gradient-text">todo lo que existe.</span></h1>
+        <p class="hero-lead">Un espacio para resolver desafíos de codificación, lógica y análisis digital. Observa, investiga y encuentra lo que otros pasan por alto.</p>
         <div class="hero-actions">
-          <a class="button button-primary" href="reto-001.html">Explorar el reto 001 <span aria-hidden="true">→</span></a>
-          <a class="button button-ghost" href="#filosofia">Acerca del laboratorio</a>
+          <a class="button button-primary" href="#reto-001">Explorar el primer reto <span>→</span></a>
+          <a class="button button-ghost" href="#filosofia">Conoce KaiserD</a>
         </div>
+        <div class="hero-meta"><span><i class="dot dot-cyan"></i> RETOS PRÁCTICOS</span><span><i class="dot dot-purple"></i> DIFICULTAD PROGRESIVA</span><span><i class="dot dot-green"></i> APRENDE INVESTIGANDO</span></div>
       </div>
-      <figure class="seal-plate" aria-labelledby="seal-caption">
-        <figcaption class="plate-top" id="seal-caption"><span>Imperial Seal III</span><span>16 × 16</span></figcaption>
-        <div class="plate-art">
-          <img src="assets/marca/sello.svg" width="128" height="128" alt="Sello circular con cortes ortogonales y núcleo ocre">
+      <div class="hero-terminal">
+        <div class="terminal-top"><div class="window-dots"><i></i><i></i><i></i></div><span>kaiser_terminal.exe</span><span class="terminal-live">● ONLINE</span></div>
+        <div class="terminal-body">
+          <div class="terminal-line"><span class="prompt">visitor@kaiser:~$</span> initialize_challenge</div>
+          <div class="terminal-output">Iniciando entorno de investigación<span class="dots">...</span></div>
+          <div class="terminal-line"><span class="prompt">visitor@kaiser:~$</span> scan --hidden-data</div>
+          <div class="terminal-output success">[+] Señal detectada</div>
+          <div class="terminal-output success">[+] Archivo disponible</div>
+          <div class="terminal-output warning">[?] Información no identificada</div>
+          <div class="terminal-spacer"></div>
+          <div class="terminal-line"><span class="prompt">visitor@kaiser:~$</span> <span class="cursor"></span></div>
         </div>
-        <div class="plate-terminal"><span class="prompt" aria-hidden="true">›</span> Archivo 001 <span class="plate-state"><i></i> Disponible</span></div>
-      </figure>
+        <div class="terminal-bottom"><span>SESSION: PUBLIC</span><span>ENCRYPTION: N/A</span><span>BUILD 001</span></div>
+      </div>
+      <div class="hero-scroll">DESPLÁZATE PARA EXPLORAR <span>↓</span></div>
     </section>
 
     <section class="manifesto section-wrap" id="filosofia">
-      <div class="section-kicker">El laboratorio</div>
+      <div class="section-kicker">01 / LA IDEA</div>
       <div class="manifesto-grid">
-        <h2>La curiosidad es<br>tu mejor <span class="highlight">herramienta.</span></h2>
+        <h2>La curiosidad es<br>tu mejor <span class="gradient-text">herramienta.</span></h2>
         <div>
           <p>KaiserD convierte conceptos de programación y tecnología en experiencias prácticas. Cada desafío está diseñado para que aprendas haciendo: decodificar, analizar, conectar pistas y llegar a una conclusión.</p>
           <div class="principles">
@@ -59,20 +70,21 @@
 
     <section class="challenges section-wrap" id="desafios">
       <div class="section-heading">
-        <div><div class="section-kicker">Archivo de desafíos</div><h2>Desafíos <span class="highlight">digitales.</span></h2></div>
+        <div><div class="section-kicker">02 / ARCHIVO DE DESAFÍOS</div><h2>El conocimiento se<br><span class="gradient-text">pone a prueba.</span></h2></div>
         <span class="archive-count">01 ARCHIVO DISPONIBLE</span>
       </div>
       <article class="challenge-card" id="reto-001">
-        <div class="challenge-art" aria-hidden="true">
+        <div class="challenge-art">
           <div class="art-grid"></div>
-          <img src="assets/marca/sello.svg" width="128" height="128" alt="">
-          <span class="art-label">SEÑAL / 001</span>
-          <span class="art-bottom">BASE64 → PNG</span>
+          <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+          <img class="art-code" src="assets/marca/sello.svg" width="128" height="128" alt="">
+          <div class="art-label">SIGNAL / 001</div>
+          <div class="art-bottom">UNKNOWN DATA<br><span>INVESTIGATION REQUIRED</span></div>
         </div>
         <div class="challenge-info">
-          <div class="card-topline"><span class="status"><i></i> DISPONIBLE</span><span class="challenge-id">KD / 001</span></div>
+          <div class="card-topline"><span class="status"><i></i> DISPONIBLE</span><span class="challenge-id">KP / 001</span></div>
           <div class="tag-row"><span>BASE64</span><span>PNG</span><span>METADATOS</span></div>
-          <h3>La señal<br><span class="highlight">encontrada.</span></h3>
+          <h3>La señal<br><span class="gradient-text">encontrada.</span></h3>
           <p>Una cadena Base64 es el punto de partida. Descubre qué información contiene y encuentra la palabra que permanece oculta.</p>
           <div class="challenge-facts"><div><small>DIFICULTAD</small><b>AVANZADO</b></div><div><small>ETAPAS</small><b>03</b></div><div><small>TIPO</small><b>FORENSE DIGITAL</b></div></div>
           <a class="button button-primary full-button" href="reto-001.html">Abrir archivo 001 <span>→</span></a>
@@ -81,11 +93,19 @@
       <div class="coming-soon"><span class="lock">⌑</span><div><b>Más archivos en preparación</b><small>Los próximos desafíos elevarán la dificultad.</small></div><span class="coming-tag">PRÓXIMAMENTE</span></div>
     </section>
 
+    <section class="closing section-wrap">
+      <div class="closing-rule"></div>
+      <img class="closing-mark" src="assets/marca/sello.svg" width="128" height="128" alt="">
+      <h2>Think beyond<br><span class="gradient-text">the obvious.</span></h2>
+      <p>Observa los detalles. Sigue las pistas. Encuentra la respuesta.</p>
+      <a href="#reto-001" class="text-link">COMENZAR INVESTIGACIÓN <span>↗</span></a>
+    </section>
   </main>
 
   <footer class="footer">
     <a class="brand footer-brand" href="#inicio" aria-label="KaiserD · Inicio"><img src="assets/marca/kaiserd.svg" width="352" height="128" alt=""></a>
-    <span>© <span id="year"></span> KaiserD</span>
+    <span>CODE. LEARN. INVESTIGATE.</span>
+    <span>© <span id="year"></span> KAISERD</span>
   </footer>
   <script src="script.js"></script>
 </body>

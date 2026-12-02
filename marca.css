@@ -1,0 +1,120 @@
+@import url("assets/marca/paleta.css");
+
+:root {
+  color-scheme: dark;
+  --bg: var(--kaiserd-carbon);
+  --text: var(--kaiserd-marfil);
+  --panel: #1e1f23;
+  --panel2: #24252a;
+  --line: #4a4536;
+  --muted: #b9b6ae;
+  --cyan: var(--kaiserd-ocre);
+  --purple: var(--kaiserd-ocre);
+  --green: #a8d4ae;
+}
+
+.brand img {
+  display: block;
+  width: 145px;
+  height: auto;
+}
+
+.footer-brand img { width: 106px; }
+
+a:focus-visible, button:focus-visible, #answerInput:focus-visible {
+  outline: 2px solid var(--kaiserd-ocre);
+  outline-offset: 3px;
+}
+
+.ambient-a, .ambient-b { background: var(--kaiserd-ocre); opacity: .08; }
+
+.gradient-text {
+  background: none;
+  color: var(--kaiserd-ocre);
+}
+
+.button-primary {
+  background: var(--kaiserd-ocre);
+  color: var(--kaiserd-carbon);
+  box-shadow: none;
+}
+
+.button-ghost, .nav-cta {
+  border-color: var(--line);
+  color: var(--text);
+}
+
+.hero-terminal, .challenge-card, .panel, .answer-input-row {
+  background: var(--panel);
+  border-color: var(--line);
+  box-shadow: none;
+}
+
+.answer-input-row, .terminal-body { background: #111215; }
+.terminal-top, .terminal-bottom { background: var(--panel2); }
+
+.window-dots i, .window-dots i:nth-child(2), .window-dots i:nth-child(3) {
+  background: var(--kaiserd-ocre);
+}
+
+.terminal-output.success, .status, .success-kicker, .success-stamp { color: var(--green); }
+.terminal-output.warning, .level-chip, .hint-toggle, .panel-icon.purple, .answer-symbol {
+  color: var(--kaiserd-ocre);
+}
+
+.level-chip, .panel-icon, .panel-icon.purple, .archive-count, .tag-row span {
+  border-color: var(--line);
+}
+
+.tag-row span { color: var(--kaiserd-ocre); }
+.hint-content { background: #c7aa5814; color: var(--text); }
+.eyebrow-line { background: var(--line); }
+
+.topbar, .manifesto, .challenges, .footer, .hint-area, .answer-foot, .tool-item {
+  border-color: var(--line);
+}
+.mission-divider { background: var(--line); }
+
+.hero-lead, .hero-meta, .hero-scroll, .terminal-top, .terminal-bottom,
+.terminal-output, .manifesto-grid > div > p, .principles small, .archive-count,
+.challenge-id, .challenge-info > p, .challenge-facts small, .coming-soon,
+.coming-tag, .closing p, .footer, .back-link, .reto-intro, .panel-heading small,
+.mission-main > p, .file-meta, .clue-list li, .side-kicker, .tool-item small,
+.side-note, .caution-card p, .answer-heading p, #answerForm label,
+.answer-foot, .reto-footer-line, #answerInput::placeholder {
+  color: var(--muted);
+}
+
+.challenge-art {
+  background: radial-gradient(ellipse at center, #333024, #151619 72%);
+}
+
+.art-grid {
+  background-image: linear-gradient(#c7aa581d 1px, transparent 1px),
+    linear-gradient(90deg, #c7aa581d 1px, transparent 1px);
+}
+
+.art-orbit, .orbit-two {
+  border-color: #c7aa5852;
+  box-shadow: none;
+  max-width: 84%;
+}
+
+img.art-code { width: min(38%, 154px); height: auto; }
+img.closing-mark { display: block; width: 54px; height: auto; margin: 0 auto 20px; }
+
+.art-label, .art-bottom { color: var(--muted); }
+.closing-rule { background: linear-gradient(90deg, transparent, var(--kaiserd-ocre), transparent); }
+
+@media (max-width: 600px) {
+  .brand img { width: 126px; }
+  .footer-brand img { width: 100px; }
+  .topbar nav { background: var(--panel); }
+  .download-button { min-width: 0; max-width: 100%; }
+  #answerInput { min-width: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .cursor { animation: none; }
+}
