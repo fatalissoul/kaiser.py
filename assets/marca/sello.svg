@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-labelledby="titulo">
+<title id="titulo">KaiserD Imperial Seal III</title>
+<!-- Retícula 16 × 16, 8 unidades SVG por módulo. Disco (64,64) r=56. Sustracción: M64 8 V64 H120 M64 120 V88 H40, ancho 12, uniones miter y extremos butt. Núcleo r=12. -->
+<path class="cuerpo" fill="#EDECE7" d="M58 8.322356372 A56 56 0 0 0 58 119.677643628 V94 H40 V82 H70 V119.677643628 A56 56 0 0 0 119.677643628 70 H58 Z M70 8.322356372 A56 56 0 0 1 119.677643628 58 H70 Z"/><circle cx="64" cy="64" r="12" fill="#C7AA58"/>
+</svg>
