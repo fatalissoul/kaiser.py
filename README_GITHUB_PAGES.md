@@ -1,6 +1,6 @@
-# KaiserD · GitHub Pages
+# Fipher · GitHub Pages
 
-Sitio estático en español para publicar los desafíos de KaiserD en el repositorio `kaiser.py`.
+Sitio estático en español para publicar los desafíos de Fipher en el repositorio `kaiser.py`.
 
 ## Estructura
 
@@ -9,8 +9,8 @@ Sitio estático en español para publicar los desafíos de KaiserD en el reposit
 | `index.html` | Portada y catálogo. |
 | `reto-001.html` | Instrucciones, descarga, pistas y formulario del reto 001. |
 | `styles.css` | Diseño adaptable y componentes del sitio. |
-| `marca.css` | Apariencia de KaiserD. Se carga después de los estilos base en las dos páginas. |
-| `assets/marca/` | Logotipo, sello, favicons y variables de la paleta. |
+| `marca.css` | Apariencia de Fipher. Se carga después de los estilos base en las dos páginas. |
+| `assets/marca/` | Logotipo, símbolo y favicons Fipher. Incluye la guía ilustrada del cifrado de César. |
 | `script.js` | Menú móvil y pistas. |
 | `reto.js` | Envía la respuesta al validador de Cloudflare Workers y muestra el resultado. |
 | `assets/reto-001/senal_base64.txt` | Archivo descargable del reto. |
